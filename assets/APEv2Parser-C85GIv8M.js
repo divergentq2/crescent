@@ -1,0 +1,1 @@
+export{P as APEv2Parser,F as APEv2TagParser}from"./core-D_olFgJq.js";
